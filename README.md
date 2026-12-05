@@ -68,12 +68,6 @@ Full-stack developer with a B.Sc. in Computer Engineering and 5+ years of experi
 | Java Developer | **Davon Tech.** | 02/2020 – 08/2022 |
 | Full Stack Developer | Innolife Mechatronics | 04/2018 – 09/2018 |
 
-## 🚀 Selected Projects
-
-- 🖥️ **[Manjaro Starter](https://github.com/oguzkaganeren/manjaro-starter)** — Desktop onboarding app for new Manjaro users, built with Tauri (React + Rust). Open source, 2022–2023.
-- 📖 **[Manjaro Wiki](https://wiki.manjaro.org)** — Author & maintainer of plugins, settings, and server infrastructure. 2019–2022.
-- 🏦 **Life4All** — Digital transformation platform for life & pension insurance at Agito. 07/2023–Present.
-- 🏥 **Biopro** — Asset management system for the healthcare industry. 07/2020–09/2022.
 
 <div align="center">
 
